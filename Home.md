@@ -1,5 +1,11 @@
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce non ante sed turpis vulputate rutrum id ac eros. Nulla interdum sodales urna et volutpat. Mauris sit amet lacus elit. Nunc eros dolor, tincidunt sed urna vel, blandit venenatis dolor. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Curabitur in pharetra est. Suspendisse potenti. Phasellus ac metus non felis aliquet vulputate a pharetra tortor. Nulla mattis, est vitae pulvinar vehicula, urna est auctor ante, vitae dictum massa dui quis arcu. Aenean at ultrices tortor. Nullam mollis lacus condimentum mauris volutpat, condimentum tincidunt odio viverra. Morbi molestie enim orci, id mollis nulla venenatis sit amet. Fusce quis euismod lorem, lacinia vestibulum tortor. Vestibulum faucibus, dui nec cursus tristique, nulla lorem suscipit odio, in maximus libero est ut lectus. Nulla suscipit auctor pulvinar. Vestibulum fringilla arcu nisi, vitae sodales nisl tempor at.
+# Creating Docker Image
 
-In vel eros sit amet ipsum sodales vestibulum. Donec viverra, leo vitae consectetur tempus, arcu lectus varius dolor, eget vestibulum sapien nisi non enim. Sed vel est non erat sagittis varius tempus a sapien. Donec ac odio augue. Mauris felis ante, imperdiet nec odio quis, hendrerit posuere metus. Vivamus rutrum sagittis dui, a feugiat ligula imperdiet quis. Aenean eleifend ullamcorper elementum. Pellentesque feugiat nulla sodales felis aliquam faucibus. Etiam sit amet libero eget metus scelerisque ultrices sed in risus. Ut sollicitudin nunc nec nibh faucibus, id accumsan orci tincidunt. Nunc vitae malesuada libero. Maecenas maximus leo est. Nullam accumsan lorem in urna semper, quis hendrerit dui faucibus.
+Manually
 
-Donec molestie quam maximus, varius risus quis, sollicitudin libero. In quis ligula id mauris ultricies posuere. Vestibulum rutrum velit nulla, a molestie orci rutrum eget. Praesent vulputate, urna ut lacinia ultrices, ligula dolor porttitor lorem, eget rutrum nisi tellus non nulla. Donec vitae ultrices metus. Cras at nisi vel mauris auctor hendrerit a non felis. Duis quis eleifend dolor.
+```
+docker build -t loremipsum .
+```
+
+there is an automated build that generated an image
+
+https://hub.docker.com/r/dougapd/loremipsum/
